@@ -23,7 +23,6 @@ Proyek ini bertujuan memprediksi kemenangan tim Biru (`blueWins`: 1 = Menang, 0 
   - `RandomForestClassifier(n_estimators=100, random_state=42)`
 
 ## 4. Struktur Folder
-```text
 UAS_PEMBELAJARAN_MESIN_LOL/
 ├── data/
 │   └── high_diamond_ranked_10min.csv
@@ -34,10 +33,10 @@ UAS_PEMBELAJARAN_MESIN_LOL/
 │   ├── confusion_matrix_lr.png
 │   ├── perbandingan_model.png
 │   └── fitur_utama_lr.png
+├── 2413231021_I Komang Bagus Januarta_ProjectUAS_PM.pptx
 ├── train_eval.py
 ├── requirements.txt
 └── README.md
-```
 
 ## 5. Cara Menjalankan
 1. Instal dependensi yang dibutuhkan:
